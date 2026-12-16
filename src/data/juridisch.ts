@@ -71,30 +71,30 @@ De afstand wordt gemeten vanaf het hart van de stam tot de erfgrens.
     slug: 'restrictions-secheresse',
     titel: 'Waterrestricties bij droogte (VigiEau)',
     korteBeschrijving:
-      'Bij droogte legt de prefect per departement restricties op. Vier niveaus, oplopend van vigilance tot crise. De moestuin valt zelden onder de strengste maatregelen, maar de besproeiingstijden worden wél beperkt.',
+      'Bij droogte legt de prefect per departement restricties op. Vier niveaus, oplopend van vigilance tot crise. Vanaf het tweede niveau gelden er beperkingen voor het besproeien; wat er voor een moestuin mag, verschilt per besluit van de prefect.',
     wet: 'Code de l\'environnement — articles L. 211-3 en R. 211-66 t/m R. 211-74',
     artikel: 'Arrêtés préfectoraux (per departement)',
     bronUrl: 'https://vigieau.gouv.fr/',
     bronNaam: 'VigiEau — Ministère de la Transition écologique',
-    laatsteUpdate: '2025-04-01',
+    laatsteUpdate: '2026-12-16',
     geldtVoorMaanden: [6, 7, 8, 9],
     inhoud: `
 **Vier niveaus van restrictie** (vastgesteld per departement door de préfet):
 
 | Niveau | Praktijk voor moestuin |
 |---|---|
-| **Vigilance** | Sensibilisatie. Geen verplichting, wel aansporing zuinig om te gaan. |
-| **Alerte** | Besproeien tussen 20:00 en 8:00 toegestaan; overdag verboden. |
-| **Alerte renforcée** | Idem als Alerte; sproei-uren kunnen verder beperkt zijn (vaak max. 8 uur per dag). |
-| **Crise** | Besproeien moestuin meestal nog toegestaan, maar zwembaden bijvullen, autowassen en gazons sproeien zijn verboden. In sommige departementen óók moestuinbesproeiing verboden. |
+| **Vigilance** | Oproep om zuinig te zijn met water. Er geldt geen verbod. |
+| **Alerte** | Beperkingen op onder meer het besproeien. De uren waarop het wel mag, staan in het besluit voor jouw gebied. |
+| **Alerte renforcée** | Strengere beperkingen op onder meer het besproeien. |
+| **Crise** | Water alleen voor noodzakelijk gebruik, zoals gezondheid en drinkwater. Ga er niet van uit dat je de moestuin nog mag besproeien. |
 
-**Wat wél altijd mag (alle niveaus):**
-- Druppelirrigatie (*goutte à goutte*) — vaak expliciet uitgezonderd
+**Soms uitgezonderd (controleer dit altijd voor jouw gemeente):**
+- Druppelirrigatie (*goutte à goutte*)
 - Handmatig water geven met gieter
-- Opgevangen regenwater gebruiken (behalve in sommige *crise*-situaties)
+- Opgevangen regenwater gebruiken
 
 **Hoe vind ik mijn restrictie?**
-Live status per departement op [vigieau.gouv.fr](https://vigieau.gouv.fr/) — de officiële kaart. De situatie kan binnen één week veranderen.
+Vul je adres in op [vigieau.gouv.fr](https://vigieau.gouv.fr/), de officiële dienst. Daar staan ook de uren en uitzonderingen voor jouw gemeente. De situatie kan binnen één week veranderen.
 
 **Sancties:**
 - Contraventie van klasse 5: maximaal **1500 € boete** (3000 € bij recidive)
