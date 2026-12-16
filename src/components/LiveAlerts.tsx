@@ -2,11 +2,7 @@
 
 import { useEffect, useState } from 'react';
 
-interface Restriction {
-  niveau: 'vigilance' | 'alerte' | 'alerte_renforcee' | 'crise' | 'geen';
-  label: string;
-  detail?: string;
-}
+import type { Restriction } from '@/lib/vigieau';
 
 interface LiveAlertsProps {
   maandNummer: number;
@@ -21,6 +17,7 @@ const NIVEAU_KLEUR: Record<Restriction['niveau'], string> = {
   alerte: '#E07A5F',
   alerte_renforcee: '#C44536',
   crise: '#800000',
+  onbekend: '#9A9A9A',
 };
 
 const NIVEAU_LABEL: Record<Restriction['niveau'], string> = {
@@ -29,6 +26,7 @@ const NIVEAU_LABEL: Record<Restriction['niveau'], string> = {
   alerte: 'Alerte',
   alerte_renforcee: 'Alerte renforcée',
   crise: 'Crise',
+  onbekend: 'stand onbekend',
 };
 
 export default function LiveAlerts({ maandNummer }: LiveAlertsProps) {
@@ -56,7 +54,7 @@ export default function LiveAlerts({ maandNummer }: LiveAlertsProps) {
         setError(null);
       })
       .catch(() => {
-        setError('Kon Propluvia niet bereiken — check direct via propluvia.developpement-durable.gouv.fr');
+        setError('De actuele stand is nu niet op te halen. Kijk op vigieau.gouv.fr voordat je gaat besproeien.');
       })
       .finally(() => setLoading(false));
   }, [dept, maandNummer]);
@@ -78,7 +76,7 @@ export default function LiveAlerts({ maandNummer }: LiveAlertsProps) {
   return (
     <div className="card">
       <div className="eyebrow mb-3">Actueel — {deptNaam ?? dept}</div>
-      {loading && <p className="text-sm text-ink/60">Even wachten — Propluvia raadplegen…</p>}
+      {loading && <p className="text-sm text-ink/60">Even wachten — VigiEau raadplegen…</p>}
       {error && <p className="text-sm text-bordeaux">{error}</p>}
       {restrictie && (
         <div className="flex items-start gap-3">
@@ -95,12 +93,13 @@ export default function LiveAlerts({ maandNummer }: LiveAlertsProps) {
             <p className="text-xs text-ink/50 mt-2 !mb-0">
               Bron:{' '}
               <a
-                href={`https://propluvia.developpement-durable.gouv.fr/`}
+                href="https://vigieau.gouv.fr/"
                 target="_blank"
                 rel="noreferrer"
               >
-                Propluvia
+                VigiEau
               </a>
+              , hoogste niveau in het departement; per gemeente kan het lager zijn.
             </p>
           </div>
         </div>

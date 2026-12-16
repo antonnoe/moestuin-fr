@@ -143,7 +143,7 @@ export const juli: Maand = {
         { gewas: 'Eerste vijgen', latijn: 'Ficus carica' },
       ],
       onderhoud: [
-        'Propluvia dagelijks checken — restricties zijn nu actief',
+        'VigiEau dagelijks checken — restricties zijn nu actief',
         'Druppelirrigatie in de avond, één keer per 2–3 dagen flink (niet dagelijks weinig)',
         'Mulchlaag 5–10 cm dik aanvullen: stro, gemaaid gras, schors',
         'Schaduwdoek voor sla, aubergine en jonge planten bij >32 °C',

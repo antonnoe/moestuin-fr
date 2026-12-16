@@ -28,7 +28,7 @@ export default function OverPagina() {
       <ul className="list-disc pl-6 space-y-2">
         <li>
           <strong>Primaire wettelijke bronnen</strong> voor het juridisch luik: Légifrance,
-          ministeriële arrêtés op .gouv.fr, Propluvia. Zie de bronlinks op de juridisch-pagina.
+          ministeriële arrêtés op .gouv.fr, VigiEau. Zie de bronlinks op de juridisch-pagina.
         </li>
         <li>
           <strong>Franse moestuintraditie</strong>: gespecialiseerde uitgaven en sites zoals{' '}
@@ -54,11 +54,11 @@ export default function OverPagina() {
 
       <h2>Live data</h2>
       <p>
-        Waterrestricties komen rechtstreeks van <strong>Propluvia</strong>, het officiële
-        meldsysteem van het Ministère de la Transition écologique. Het systeem wordt elke 6 uur
+        Waterrestricties komen rechtstreeks van <strong>VigiEau</strong>, de officiële
+        dienst van de Franse overheid en opvolger van Propluvia. De stand wordt elk uur
         ververst. Bij twijfel of onbereikbaarheid: ga rechtstreeks naar{' '}
-        <a href="https://propluvia.developpement-durable.gouv.fr/" target="_blank" rel="noreferrer">
-          propluvia.developpement-durable.gouv.fr
+        <a href="https://vigieau.gouv.fr/" target="_blank" rel="noreferrer">
+          vigieau.gouv.fr
         </a>
         .
       </p>

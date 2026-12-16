@@ -9,7 +9,7 @@ Interactieve jaarkalender voor de Franse moestuin, gestructureerd per klimaatzon
 - **Juridisch luik** met vijf wetsartikelen (plantafstanden, regenwater, droogterestricties, AGEC-compost, glyfosaat-verbod) — primaire bronnen via Légifrance
 - **Variétés anciennes**: traditionele Franse rassen, met zaadhandel-links
 - **Woordenlijst NL-FR-Latijn**, zoekbaar
-- **Live data**: actuele Propluvia-waterrestricties per departement (ISR, 6u cache)
+- **Live data**: actuele VigiEau-waterrestricties per departement (1 uur cache)
 
 ## Stack
 
@@ -40,14 +40,14 @@ src/
 │   ├── varietes/           # Lokale rassen
 │   ├── woordenlijst/       # NL-FR-Latijn
 │   ├── over/               # Bronnen & methodologie
-│   └── api/waterrestricties/  # Propluvia proxy
+│   └── api/waterrestricties/  # VigiEau proxy
 ├── components/
 │   ├── Header, Footer
 │   ├── ClimateMap          # MapLibre kaart van Frankrijk
 │   ├── YearCycle           # Signature: 12-maanden cirkel
 │   ├── ZoneSelector        # Sticky zone-switcher
 │   ├── MonthContent        # Zaai/plant/oogst/onderhoud panelen
-│   ├── LiveAlerts          # Propluvia status
+│   ├── LiveAlerts          # VigiEau status
 │   └── ImageGallery
 ├── data/
 │   ├── zones.ts            # 5 klimaatzones + 96 departementen mapping
@@ -96,7 +96,7 @@ Indeling per departement in `src/data/zones.ts` → array `DEPARTEMENTEN`. Eén 
 
 ### Live data
 
-De Propluvia-route (`src/app/api/waterrestricties/route.ts`) leest een open data-bron van data.gouv.fr. De endpoint-URL is meegegeven als constante (`PROPLUVIA_API`). Wijzigt de bron, dan één regel aanpassen. Bij falen geeft de API gracieus terug met een directe link naar Propluvia.
+De route (`src/app/api/waterrestricties/route.ts`) leest VigiEau; het adres en de vertaling van de niveaus staan in `src/lib/vigieau.ts`. Is de bron onbereikbaar of de waarde onbekend, dan toont de tool "stand onbekend" met een link naar VigiEau, nooit "geen restricties".
 
 ## Afbeeldingen
 
@@ -120,7 +120,7 @@ De hoofdpagina `/de-franse-moestuin/` op Infofrankrijk blijft, met een korte int
 |---|---|
 | Eind januari | Update juridisch luik (nieuwe arrêtés van vorig jaar) |
 | Eind april | Update belastinggids-link, fact-check Saints de Glace data |
-| Mei | Voorbereiding canicule-tools, Propluvia testen |
+| Mei | Voorbereiding canicule-tools, VigiEau testen |
 | September | Update herfst-content, controle zaadhandel-links |
 | December | Jaarlijkse review, plannen voor nieuw seizoen |
 

@@ -64,18 +64,18 @@ De afstand wordt gemeten vanaf het hart van de stam tot de erfgrens.
 
 **Subsidie mogelijk:** sommige *régions* en *départements* geven subsidies voor regenwatertanks vanaf bepaalde inhoud. Check bij de regionale milieudienst (DREAL).
 
-**Let op:** in gebieden met restricties d'eau (Propluvia) blijven die restricties gelden — ook voor opgevangen regenwater dat al in de tank zit, in sommige gevallen niveau "crise".
+**Let op:** in gebieden met restricties d'eau (VigiEau) blijven die restricties gelden — ook voor opgevangen regenwater dat al in de tank zit, in sommige gevallen niveau "crise".
     `,
   },
   {
     slug: 'restrictions-secheresse',
-    titel: 'Waterrestricties bij droogte (Propluvia)',
+    titel: 'Waterrestricties bij droogte (VigiEau)',
     korteBeschrijving:
       'Bij droogte legt de prefect per departement restricties op. Vier niveaus, oplopend van vigilance tot crise. De moestuin valt zelden onder de strengste maatregelen, maar de besproeiingstijden worden wél beperkt.',
     wet: 'Code de l\'environnement — articles L. 211-3 en R. 211-66 t/m R. 211-74',
     artikel: 'Arrêtés préfectoraux (per departement)',
-    bronUrl: 'https://propluvia.developpement-durable.gouv.fr/',
-    bronNaam: 'Propluvia — Ministère de la Transition écologique',
+    bronUrl: 'https://vigieau.gouv.fr/',
+    bronNaam: 'VigiEau — Ministère de la Transition écologique',
     laatsteUpdate: '2025-04-01',
     geldtVoorMaanden: [6, 7, 8, 9],
     inhoud: `
@@ -94,7 +94,7 @@ De afstand wordt gemeten vanaf het hart van de stam tot de erfgrens.
 - Opgevangen regenwater gebruiken (behalve in sommige *crise*-situaties)
 
 **Hoe vind ik mijn restrictie?**
-Live status per departement op [propluvia.developpement-durable.gouv.fr](https://propluvia.developpement-durable.gouv.fr/) — de officiële kaart. De situatie kan binnen één week veranderen.
+Live status per departement op [vigieau.gouv.fr](https://vigieau.gouv.fr/) — de officiële kaart. De situatie kan binnen één week veranderen.
 
 **Sancties:**
 - Contraventie van klasse 5: maximaal **1500 € boete** (3000 € bij recidive)

@@ -152,7 +152,7 @@ export const mei: Maand = {
         'Druppel­irrigatie op volledige werking',
         'Tomaten: dieven, opbinden, geen onderste bladeren tegen grond',
         'Bouillie bordelaise: laatste preventieve behandeling op druif vóór bloei',
-        'Eerste hitte-arrêté mogelijk — Propluvia checken',
+        'Eerste hitte-arrêté mogelijk — VigiEau checken',
         'Lavendel- en lavandin-velden komen in bloei eind mei',
       ],
     },

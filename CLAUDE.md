@@ -4,7 +4,7 @@ Repo: moestuin-fr
 
 ## Wat dit is
 
-De Franse moestuin: een interactieve jaarkalender per klimaatzone, onderdeel van Infofrankrijk.com. Met klikbare klimaatkaart, twaalf maandpagina's, juridisch luik, traditionele rassen, woordenlijst NL-FR-Latijn en live waterrestricties (Propluvia).
+De Franse moestuin: een interactieve jaarkalender per klimaatzone, onderdeel van Infofrankrijk.com. Met klikbare klimaatkaart, twaalf maandpagina's, juridisch luik, traditionele rassen, woordenlijst NL-FR-Latijn en live waterrestricties (VigiEau).
 
 ## Live adres
 
@@ -12,7 +12,7 @@ https://moestuin-fr.vercel.app (README.md, `src/app/manifest.ts` en `src/compone
 
 ## Opbouw
 
-- `src/app/`: layout.tsx, page.tsx (kaart en jaarcyclus), `maand/[slug]/`, `juridisch/`, `varietes/`, `woordenlijst/`, `over/`, `manifest.ts`, `api/waterrestricties/route.ts` (Propluvia-proxy, 6 uur cache)
+- `src/app/`: layout.tsx, page.tsx (kaart en jaarcyclus), `maand/[slug]/`, `juridisch/`, `varietes/`, `woordenlijst/`, `over/`, `manifest.ts`, `api/waterrestricties/route.ts` (proxy naar VigiEau, 1 uur cache)
 - `src/components/`: ClimateMap, EmbedResizer, Footer, Header, ImageGallery, LiveAlerts, MobileBridge (QR-knop), MonthContent, Shell, YearCycle, ZoneSelector
 - `src/data/`: zones.ts, juridisch.ts, varietes.ts, woordenlijst.ts, `maanden/` (één bestand per maand)
 - `src/lib/types.ts`
@@ -25,7 +25,7 @@ Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, MapLibre GL JS, `qr
 
 ## Externe diensten en namen van omgevingsvariabelen
 
-- Vercel (hosting), data.gouv.fr (open data Propluvia), Légifrance (bronnen juridisch luik), Unsplash en Wikimedia (afbeeldingen)
+- Vercel (hosting), api.vigieau.gouv.fr (waterrestricties, zonder sleutel), Légifrance (bronnen juridisch luik), Unsplash en Wikimedia (afbeeldingen)
 - Omgevingsvariabelen: geen in de code gevonden
 
 ## Hoe het live gaat
@@ -39,8 +39,8 @@ Bron: README.md en IMAGES.md.
 - Maanden: één TypeScript-bestand per maand in `src/data/maanden/`; juni is de referentiemaand.
 - Klimaatzones aanpassen in `src/data/zones.ts`, array `DEPARTEMENTEN`, één regel per departement.
 - Juridisch luik (`src/data/juridisch.ts`): `bronUrl` moet naar Légifrance of een `.gouv.fr`-site wijzen, `laatsteUpdate` markeert de laatste controle.
-- Propluvia-route: de endpoint staat als constante `PROPLUVIA_API`; bij falen geeft de API gracieus terug met een link naar Propluvia.
-- Onderhoudscyclus: eind januari juridisch luik, eind april belastinggids-link en Saints de Glace, mei canicule-tools en Propluvia testen, september herfstcontent en zaadhandel-links, december jaarlijkse review.
+- Waterrestricties (16-12-2026): bron is VigiEau (`src/lib/vigieau.ts`), want het oude Propluvia-bestand op data.gouv.fr bestaat niet meer. Bij een storing of een onbekende waarde geeft de route `onbekend`, nooit `geen`. Geen sproeitijden in de meldingen: die verschillen per arrêté.
+- Onderhoudscyclus: eind januari juridisch luik, eind april belastinggids-link en Saints de Glace, mei canicule-tools en VigiEau testen, september herfstcontent en zaadhandel-links, december jaarlijkse review.
 - Afbeeldingen: Unsplash is een placeholder, eigen foto's gaan naar `public/images/maanden/<maand>/`. Elke `alt` is beschrijvend, `credit` is altijd ingevuld bij auteursrechtelijk beschermd materiaal, Wikimedia-foto's met attributie en licentie.
 - Licentie: inhoud is van Communities Abroad, code op verzoek beschikbaar onder MIT.
 - De hoofdpagina `/de-franse-moestuin/` op Infofrankrijk blijft bestaan met een korte intro en een knop naar de jaarkalender.

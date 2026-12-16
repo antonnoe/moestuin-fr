@@ -143,7 +143,7 @@ export const augustus: Maand = {
         { gewas: 'Pruimen (Reine-Claude)' },
       ],
       onderhoud: [
-        'Propluvia dagelijks: restricties d\'eau staan vaak op alerte renforcée of crise',
+        'VigiEau dagelijks: restricties d\'eau staan vaak op alerte renforcée of crise',
         'Druppelsysteem nakijken op verstoppingen (kalkaanslag)',
         'Mulchlaag 5–10 cm aanvullen — stro, schors, gemaaid gras',
         'Zaden van laat-gepoot gewas binnen voor 20:00 oogsten (anders te warm)',
