@@ -21,7 +21,7 @@ https://moestuin-fr.vercel.app (README.md, `src/app/manifest.ts` en `src/compone
 
 ## Techniek
 
-Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, MapLibre GL JS, `qrcode.react`. Statische gegevens in TypeScript, geen database. Scripts: `npm run dev`, `build`, `start`, `lint`. Externe afbeeldingen zijn alleen toegestaan van images.unsplash.com, upload.wikimedia.org en infofrankrijk.com (remotePatterns in `next.config.mjs`). Een Content-Security-Policy `frame-ancestors` bepaalt welke sites de pagina mogen insluiten (infofrankrijk.com, infopoche.fr en zichzelf).
+Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, MapLibre GL JS, `qrcode.react`. Statische gegevens in TypeScript, geen database. Scripts: `npm run dev`, `build`, `start`, `lint`. Externe afbeeldingen zijn alleen toegestaan van images.unsplash.com, upload.wikimedia.org en infofrankrijk.com (remotePatterns in `next.config.mjs`). Een Content-Security-Policy `frame-ancestors` bepaalt welke sites de pagina mogen insluiten (infofrankrijk.com en subdomeinen, de voorproef infofrankrijk-next.vercel.app, infopoche.fr en zichzelf).
 
 ## Externe diensten en namen van omgevingsvariabelen
 
